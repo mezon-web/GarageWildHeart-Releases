@@ -12,14 +12,14 @@
 
 **Windows 64bit版 / 日本語 / オフラインで遊べます。**
 
-- **[ゲームをダウンロード（v1.10.36・ZIP・約107 MB）](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.36/GarageWildHeart-1.10.36-win-x64.zip)**
-- [遊び方](遊び方.md) · [更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.36)
+- **[ゲームをダウンロード（v1.10.39・ZIP）](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.39/GarageWildHeart-1.10.39-win-x64.zip)**
+- [遊び方](遊び方.md) · [更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.39)
 
 ![ガレージ・ワイルドハートのタイトル画面](images/title.png)
 
 ## 今回の更新
 
-会話、選択、検査をキーボードで進められるようにしました。検査結果に合ったセリフを増やし、レポートで選んだ修理や追加の点検を読み返せます。全3話の攻略チャートも更新しました。
+リンがアオイに声をかけ、新人を紹介されてから相談する流れにしました。診断機では故障コードの記録と失火波形の説明を見直し、煙の出口を自分で報告する操作と、タンク圧の「大気圧 0 Pa」の基準線を追加しました。
 
 ## どんなゲーム？
 
@@ -92,8 +92,8 @@
 ## 詳しい案内
 
 - [遊び方・保存データ・ファイルの確認](遊び方.md)
-- [v1.10.36の更新内容](release-notes/v1.10.36.md) · [過去の配布版](https://github.com/mezon-web/GarageWildHeart-Releases/releases)
-- [動作確認について](検証.md) · [ZIPのSHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.36/GarageWildHeart-1.10.36-win-x64.zip.sha256)
+- [v1.10.39の更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.39) · [過去の配布版](https://github.com/mezon-web/GarageWildHeart-Releases/releases)
+- [動作確認について](検証.md) · [ZIPのSHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.39/GarageWildHeart-1.10.39-win-x64.zip.sha256)
 
 本作の車両や診断値は架空のものです。実車の整備には使用しないでください。
 
