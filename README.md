@@ -12,14 +12,14 @@
 
 **Windows 64bit版 / 日本語 / オフラインで遊べます。**
 
-- **[ゲームをダウンロード（v1.10.39・ZIP）](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.39/GarageWildHeart-1.10.39-win-x64.zip)**
-- [遊び方](遊び方.md) · [更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.39)
+- **[ゲームをダウンロード（v1.10.40・ZIP）](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.40/GarageWildHeart-1.10.40-win-x64.zip)**
+- [遊び方](遊び方.md) · [更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.40)
 
 ![ガレージ・ワイルドハートのタイトル画面](images/title.png)
 
 ## 今回の更新
 
-リンがアオイに声をかけ、新人を紹介されてから相談する流れにしました。診断機では故障コードの記録と失火波形の説明を見直し、煙の出口を自分で報告する操作と、タンク圧の「大気圧 0 Pa」の基準線を追加しました。
+レイのコイルの説明、真琴の問診と燃料補正の予想、ナツへの声かけと後日談の台詞を整えました。診断機では、やり直した検査の記録と故障コードの表示を見直しました。
 
 ## どんなゲーム？
 
@@ -87,13 +87,13 @@
 
 ## 以前の版から遊んでいる方へ
 
-ゲームを終了してから、新しいZIPを別のフォルダーへ展開し、「はじめから」で開始してください。保存形式が5に変わりました。旧形式のオートセーブは新規開始時に、手動枠は保存先に選んだ時点で置き換わります。
+ゲームを終了してから、新しいZIPを別のフォルダーへ展開してください。保存形式は5です。v1.10.39で第2話の問診や燃料補正の途中に保存したデータからも再開できます。旧形式のオートセーブは新規開始時に、手動枠は保存先に選んだ時点で置き換わります。
 
 ## 詳しい案内
 
 - [遊び方・保存データ・ファイルの確認](遊び方.md)
-- [v1.10.39の更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.39) · [過去の配布版](https://github.com/mezon-web/GarageWildHeart-Releases/releases)
-- [動作確認について](検証.md) · [ZIPのSHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.39/GarageWildHeart-1.10.39-win-x64.zip.sha256)
+- [v1.10.40の更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.40) · [過去の配布版](https://github.com/mezon-web/GarageWildHeart-Releases/releases)
+- [動作確認について](検証.md) · [ZIPのSHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.40/GarageWildHeart-1.10.40-win-x64.zip.sha256)
 
 本作の車両や診断値は架空のものです。実車の整備には使用しないでください。
 
