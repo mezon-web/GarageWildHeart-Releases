@@ -12,14 +12,14 @@
 
 **Windows 64bit版 / 日本語 / オフラインで遊べます。**
 
-- **[ゲームをダウンロード（v1.10.41・ZIP）](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.41/GarageWildHeart-1.10.41-win-x64.zip)**
-- [遊び方](遊び方.md) · [更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.41)
+- **[ゲームをダウンロード（v1.10.42・ZIP）](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.42/GarageWildHeart-1.10.42-win-x64.zip)**
+- [遊び方](遊び方.md) · [更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.42)
 
 ![ガレージ・ワイルドハートのタイトル画面](images/title.png)
 
 ## 今回の更新
 
-全3話の問診・検査と終章の台詞5か所を整えました。どの条件で揺れや測定値を比べるのか、フェスで誰が手を振っているのかが伝わりやすくなりました。
+第1話では、アオイが挿絵を見せながら診断機のつなぎ方を教えてくれます。タイトルCG7枚は「CGアルバム」でいつでも開けます。接続の挿絵は、本編で見たあとに見返せます。序章から第3話の台詞と選択肢も整えました。
 
 ## どんなゲーム？
 
@@ -92,8 +92,8 @@
 ## 詳しい案内
 
 - [遊び方・保存データ・ファイルの確認](遊び方.md)
-- [v1.10.41の更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.41) · [過去の配布版](https://github.com/mezon-web/GarageWildHeart-Releases/releases)
-- [動作確認について](検証.md) · [ZIPのSHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.41/GarageWildHeart-1.10.41-win-x64.zip.sha256)
+- [v1.10.42の更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.42) · [過去の配布版](https://github.com/mezon-web/GarageWildHeart-Releases/releases)
+- [動作確認について](検証.md) · [ZIPのSHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.42/GarageWildHeart-1.10.42-win-x64.zip.sha256)
 
 本作の車両や診断値は架空のものです。実車の整備には使用しないでください。
 
