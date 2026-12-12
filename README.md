@@ -14,8 +14,8 @@ Created by Mezon-R　© 2026 Mezon-R
 
 **Windows 64bit版 / 日本語 / オフラインで遊べます。**
 
-- **[ゲームをダウンロード（v1.10.46・ZIP）](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.46/GarageWildHeart-1.10.46-win-x64.zip)**
-- [遊び方](遊び方.md) · [更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.46)
+- **[ゲームをダウンロード（v1.10.47・ZIP）](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.47/GarageWildHeart-1.10.47-win-x64.zip)**
+- [遊び方](遊び方.md) · [更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.47)
 
 ![ガレージ・ワイルドハートのタイトル画面](images/title.png)
 
@@ -103,13 +103,15 @@ Created by Mezon-R　© 2026 Mezon-R
 
 ## 以前の版から遊んでいる方へ
 
-ゲームを終了してから、新しいZIPを別のフォルダーへ展開してください。保存形式は5です。v1.10.39で第2話の問診や燃料補正の途中に保存したデータからも再開できます。旧形式のオートセーブは新規開始時に、手動枠は保存先に選んだ時点で置き換わります。
+設定・セーブデータを起動用EXEの隣の`UserData`に保存します。旧保存先のデータは残りますが、自動移行されず初期状態で始まります。今後の更新時は、終了後に`UserData`を新しいEXEの隣にコピーしてください。
+
+書き込み可能な場所にフォルダーごと展開してください。展開先を削除すると `UserData` も消えるので、必要な場合は先にバックアップしてください。
 
 ## 詳しい案内
 
 - [遊び方・保存データ・ファイルの確認](遊び方.md)
-- [v1.10.46の更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.46) · [過去の配布版](https://github.com/mezon-web/GarageWildHeart-Releases/releases)
-- [動作確認について](検証.md) · [ZIPのSHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.46/GarageWildHeart-1.10.46-win-x64.zip.sha256)
+- [v1.10.47の更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.47) · [過去の配布版](https://github.com/mezon-web/GarageWildHeart-Releases/releases)
+- [動作確認について](検証.md) · [ZIPのSHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.47/GarageWildHeart-1.10.47-win-x64.zip.sha256)
 
 本作の車両や診断値は架空のものです。実車の整備には使用しないでください。
 
