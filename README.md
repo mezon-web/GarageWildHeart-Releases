@@ -14,14 +14,16 @@ Created by Mezon-R　© 2026 Mezon-R
 
 **Windows 64bit版 / 日本語 / オフラインで遊べます。**
 
-- **[ゲームをダウンロード（v1.10.43・ZIP）](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.43/GarageWildHeart-1.10.43-win-x64.zip)**
-- [遊び方](遊び方.md) · [更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.43)
+- **[ゲームをダウンロード（v1.10.44・ZIP）](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.44/GarageWildHeart-1.10.44-win-x64.zip)**
+- [遊び方](遊び方.md) · [更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.44)
 
 ![ガレージ・ワイルドハートのタイトル画面](images/title.png)
 
 ## 今回の更新
 
-タイトル画面の左下に制作者名を追加しました。タイトル画面やプレイ中の「設定」で「クレジット」を開くと、イラストとBGMに使った制作ツールを確認できます。「閉じる」またはEscで設定に戻れます。
+第1話のコイル入替画面で、失火回数の平均を「入替前 → 入替後」の順に並べました。症状を再現したときの加速記録も、条件がそろえばそのまま比較に使えます。
+
+修理を提案するときは、お客さんに最初に見せたい記録を選べます。修理後の確認を保留したら、自分で再開するか、先輩に引き継ぐかを選びましょう。
 
 ## どんなゲーム？
 
@@ -37,7 +39,7 @@ Created by Mezon-R　© 2026 Mezon-R
 
 ## ゲーム画面
 
-以下は Windows 版 v1.10.42 のプレイ画面です。v1.10.43で変更したタイトル画面はページ上部に掲載しています。
+診断と波形の比較は Windows 版 v1.10.44、タイトルは v1.10.43、その他の画面は v1.10.42 のものです。
 
 ### 会話と選択肢
 
@@ -106,8 +108,8 @@ Created by Mezon-R　© 2026 Mezon-R
 ## 詳しい案内
 
 - [遊び方・保存データ・ファイルの確認](遊び方.md)
-- [v1.10.43の更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.43) · [過去の配布版](https://github.com/mezon-web/GarageWildHeart-Releases/releases)
-- [動作確認について](検証.md) · [ZIPのSHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.43/GarageWildHeart-1.10.43-win-x64.zip.sha256)
+- [v1.10.44の更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.44) · [過去の配布版](https://github.com/mezon-web/GarageWildHeart-Releases/releases)
+- [動作確認について](検証.md) · [ZIPのSHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.44/GarageWildHeart-1.10.44-win-x64.zip.sha256)
 
 本作の車両や診断値は架空のものです。実車の整備には使用しないでください。
 
