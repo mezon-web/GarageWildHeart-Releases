@@ -1,5 +1,7 @@
 # ガレージ・ワイルドハート
 
+Created by Mezon-R　© 2026 Mezon-R
+
 .NETは同梱していません。[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0)を別途インストールしてください。
 
 **その故障、ウチらが診ます。**
@@ -12,14 +14,14 @@
 
 **Windows 64bit版 / 日本語 / オフラインで遊べます。**
 
-- **[ゲームをダウンロード（v1.10.42・ZIP）](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.42/GarageWildHeart-1.10.42-win-x64.zip)**
-- [遊び方](遊び方.md) · [更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.42)
+- **[ゲームをダウンロード（v1.10.43・ZIP）](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.43/GarageWildHeart-1.10.43-win-x64.zip)**
+- [遊び方](遊び方.md) · [更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.43)
 
 ![ガレージ・ワイルドハートのタイトル画面](images/title.png)
 
 ## 今回の更新
 
-第1話では、アオイが挿絵を見せながら診断機のつなぎ方を教えてくれます。タイトルCG7枚は「CGアルバム」でいつでも開けます。接続の挿絵は、本編で見たあとに見返せます。序章から第3話の台詞と選択肢も整えました。
+タイトル画面の左下に制作者名を追加しました。タイトル画面やプレイ中の「設定」で「クレジット」を開くと、イラストとBGMに使った制作ツールを確認できます。「閉じる」またはEscで設定に戻れます。
 
 ## どんなゲーム？
 
@@ -35,7 +37,7 @@
 
 ## ゲーム画面
 
-以下は Windows 版 v1.10.42 のプレイ画面です。
+以下は Windows 版 v1.10.42 のプレイ画面です。v1.10.43で変更したタイトル画面はページ上部に掲載しています。
 
 ### 会話と選択肢
 
@@ -104,8 +106,8 @@
 ## 詳しい案内
 
 - [遊び方・保存データ・ファイルの確認](遊び方.md)
-- [v1.10.42の更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.42) · [過去の配布版](https://github.com/mezon-web/GarageWildHeart-Releases/releases)
-- [動作確認について](検証.md) · [ZIPのSHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.42/GarageWildHeart-1.10.42-win-x64.zip.sha256)
+- [v1.10.43の更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.43) · [過去の配布版](https://github.com/mezon-web/GarageWildHeart-Releases/releases)
+- [動作確認について](検証.md) · [ZIPのSHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.43/GarageWildHeart-1.10.43-win-x64.zip.sha256)
 
 本作の車両や診断値は架空のものです。実車の整備には使用しないでください。
 
