@@ -14,8 +14,8 @@ Created by Mezon-R　© 2026 Mezon-R
 
 **Windows 64bit版 / 日本語 / オフラインで遊べます。**
 
-- **[ゲームをダウンロード（v1.10.45・ZIP）](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.45/GarageWildHeart-1.10.45-win-x64.zip)**
-- [遊び方](遊び方.md) · [更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.45)
+- **[ゲームをダウンロード（v1.10.46・ZIP）](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.46/GarageWildHeart-1.10.46-win-x64.zip)**
+- [遊び方](遊び方.md) · [更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.46)
 
 ![ガレージ・ワイルドハートのタイトル画面](images/title.png)
 
@@ -41,7 +41,7 @@ Created by Mezon-R　© 2026 Mezon-R
 
 ## ゲーム画面
 
-「登場人物」は Windows 版 v1.10.45、診断と波形の比較は v1.10.44、タイトルは v1.10.43、その他の画面は v1.10.42 のものです。
+診断機の接続・検査の準備・CGアルバムは Windows 版 v1.10.46、「登場人物」は v1.10.45、診断と波形の比較は v1.10.44、タイトルは v1.10.43、その他の画面は v1.10.42 のものです。
 
 ### 会話と選択肢
 
@@ -53,7 +53,9 @@ Created by Mezon-R　© 2026 Mezon-R
 
 第1話では、アオイがリンの車の運転席で接続口の場所を教えてくれます。ケーブルをつないだら、自分で最初の故障コードを読み取ります。
 
-![アオイが運転席の足元を指し、診断機のケーブルをつなぐ場所を教える場面](images/scanner-connection.png)
+![アオイが接続プラグを持ち、診断機のケーブルをつなぐ場所を教える場面](images/scanner-connection.png)
+
+![検査の準備で故障コードの読み取りを始める画面](images/scanner-preparation.png)
 
 ### 診断と波形の比較
 
@@ -87,9 +89,9 @@ Created by Mezon-R　© 2026 Mezon-R
 
 ### CGアルバム
 
-タイトル画面の「CGアルバム」から、好きな絵を選んで大きく表示できます。タイトルCG7枚は最初から、第1話の接続の挿絵は本編で見たあとに開けます。
+タイトル画面の「CGアルバム」から、好きな絵を選んで大きく表示できます。タイトルCG6枚は最初から、第1話の接続の挿絵は本編で見たあとに開けます。
 
-![タイトルCG7枚と第1話の診断機接続の挿絵が並ぶCGアルバム](images/cg-album.png)
+![タイトルCG6枚と第1話の診断機接続の挿絵が並ぶCGアルバム](images/cg-album.png)
 
 ## 遊びはじめるには
 
@@ -110,8 +112,8 @@ Created by Mezon-R　© 2026 Mezon-R
 ## 詳しい案内
 
 - [遊び方・保存データ・ファイルの確認](遊び方.md)
-- [v1.10.45の更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.45) · [過去の配布版](https://github.com/mezon-web/GarageWildHeart-Releases/releases)
-- [動作確認について](検証.md) · [ZIPのSHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.45/GarageWildHeart-1.10.45-win-x64.zip.sha256)
+- [v1.10.46の更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.46) · [過去の配布版](https://github.com/mezon-web/GarageWildHeart-Releases/releases)
+- [動作確認について](検証.md) · [ZIPのSHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.46/GarageWildHeart-1.10.46-win-x64.zip.sha256)
 
 本作の車両や診断値は架空のものです。実車の整備には使用しないでください。
 
