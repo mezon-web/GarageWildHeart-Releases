@@ -1,27 +1,24 @@
 # ガレージ・ワイルドハート
 
-Created by Mezon-R　© 2026 Mezon-R
-
-.NETは同梱していません。[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0)を別途インストールしてください。
-
 **その故障、ウチらが診ます。**
 
 舞台は、港町の小さな整備工場。新人として働き始めたあなたを待っているのは、頼れる先輩たちと、愛車の不調に悩むお客さんたちです。
 
 話を聞き、車を調べ、仲間と相談しながら原因を探していく、日本語の故障診断ノベルゲームです。
 
-## ダウンロード
+> **旧版のセーブデータは自動移行されません。** v1.10.47は初期状態で始まります。以前の続きが必要な場合に備えて、旧版と旧保存先を残してください。
 
-**Windows 64bit版 / 日本語 / オフラインで遊べます。**
+**[ゲームをダウンロード](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.47/GarageWildHeart-1.10.47-win-x64.zip)**　｜　v1.10.47・Windows x64・ZIP・約165.6 MB
 
-- **[ゲームをダウンロード（v1.10.47・ZIP）](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.47/GarageWildHeart-1.10.47-win-x64.zip)**
-- [遊び方](遊び方.md) · [更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.47)
+[遊び方](遊び方.md)　｜　[検証結果](検証.md)　｜　[更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.47)　｜　[リリース一覧](https://github.com/mezon-web/GarageWildHeart-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.47/GarageWildHeart-1.10.47-win-x64.zip.sha256)
+
+[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) を別途導入してください。日本語でオフラインプレイができます。
 
 ![ガレージ・ワイルドハートのタイトル画面](images/title.png)
 
 ## 今回の更新
 
-第1話の検査画面を見やすくしました。
+v1.10.47から、設定とセーブデータを `GarageWildHeart.exe` の隣の `UserData` に保存します。[以前の版から遊んでいる方へ](#以前の版から遊んでいる方へ)
 
 ## どんなゲーム？
 
@@ -103,19 +100,25 @@ Created by Mezon-R　© 2026 Mezon-R
 
 ## 以前の版から遊んでいる方へ
 
-設定・セーブデータを起動用EXEの隣の`UserData`に保存します。旧保存先のデータは残りますが、自動移行されず初期状態で始まります。今後の更新時は、終了後に`UserData`を新しいEXEの隣にコピーしてください。
+v1.10.47から、設定とセーブデータを起動用EXEの隣の`UserData`に保存します。
 
-書き込み可能な場所にフォルダーごと展開してください。展開先を削除すると `UserData` も消えるので、必要な場合は先にバックアップしてください。
+- **v1.10.46以前からの更新**　旧保存先のデータはそのまま残ります。自動移行は行わず、初期状態で起動します。
+- **v1.10.47から次の版への更新**　ゲームを終了し、`UserData` をフォルダーごと新しいEXEの隣にコピーしてください。
+
+展開先を削除するとセーブデータも消えるため、先にバックアップしてください。
 
 ## 詳しい案内
 
 - [遊び方・保存データ・ファイルの確認](遊び方.md)
-- [v1.10.47の更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.47) · [過去の配布版](https://github.com/mezon-web/GarageWildHeart-Releases/releases)
-- [動作確認について](検証.md) · [ZIPのSHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.47/GarageWildHeart-1.10.47-win-x64.zip.sha256)
+- [動作確認について](検証.md)
 
 本作の車両や診断値は架空のものです。実車の整備には使用しないでください。
 
 画像とBGMには生成AIを使用しています。ライセンスなどの詳しい情報は、同梱の「説明書」フォルダーと[制作素材とライセンスについて](遊び方.md#制作素材とライセンスについて)をご覧ください。
 
-<!-- 次回公開時は版番号・ダウンロード直リンク・更新内容・検証範囲を更新する。匿名ダウンロードとSHA-256を確認する。GitHub Actionsは使用しない。 -->
+## クレジット
 
+Created by Mezon-R<br>
+開発・発行　Mezon-R　｜　© 2026 Mezon-R
+
+<!-- 次回公開時は版番号・ダウンロード直リンク・更新内容・検証範囲を更新する。匿名ダウンロードとSHA-256を確認する。GitHub Actionsは使用しない。 -->
