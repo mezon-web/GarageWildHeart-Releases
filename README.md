@@ -6,8 +6,6 @@
 
 話を聞き、車を調べ、仲間と相談しながら原因を探していく、日本語の故障診断ノベルゲームです。
 
-> **旧版のセーブデータは自動移行されません。** v1.10.47は初期状態で始まります。以前の続きが必要な場合に備えて、旧版と旧保存先を残してください。
-
 **[ゲームをダウンロード](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.47/GarageWildHeart-1.10.47-win-x64.zip)**　｜　v1.10.47・Windows x64・ZIP・約165.6 MB
 
 [遊び方](遊び方.md)　｜　[検証結果](検証.md)　｜　[更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.47)　｜　[リリース一覧](https://github.com/mezon-web/GarageWildHeart-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.47/GarageWildHeart-1.10.47-win-x64.zip.sha256)
@@ -15,10 +13,6 @@
 [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) を別途導入してください。日本語でオフラインプレイができます。
 
 ![ガレージ・ワイルドハートのタイトル画面](images/title.png)
-
-## 今回の更新
-
-v1.10.47から、設定とセーブデータを `GarageWildHeart.exe` の隣の `UserData` に保存します。[以前の版から遊んでいる方へ](#以前の版から遊んでいる方へ)
 
 ## どんなゲーム？
 
@@ -96,16 +90,9 @@ v1.10.47から、設定とセーブデータを `GarageWildHeart.exe` の隣の 
 
 **「Source code (zip / tar.gz)」にはゲーム本体は入っていません。** 上のダウンロードリンクをご利用ください。
 
-会話欄をクリックするか、Enter・Spaceで読み進めます。文字の大きさ・速さや音量は「設定」で調整できます。詳しい操作や保存データのバックアップ方法は[遊び方](遊び方.md)をご覧ください。
+会話欄をクリックするか、Enter・Spaceで読み進めます。文字の大きさ・速さや音量は「設定」で調整できます。
 
-## 以前の版から遊んでいる方へ
-
-v1.10.47から、設定とセーブデータを起動用EXEの隣の`UserData`に保存します。
-
-- **v1.10.46以前からの更新**　旧保存先のデータはそのまま残ります。自動移行は行わず、初期状態で起動します。
-- **v1.10.47から次の版への更新**　ゲームを終了し、`UserData` をフォルダーごと新しいEXEの隣にコピーしてください。
-
-展開先を削除するとセーブデータも消えるため、先にバックアップしてください。
+設定とセーブデータは `GarageWildHeart.exe` と同じ場所にある `UserData` に保存されます。バックアップするには、ゲームを終了してから `UserData` フォルダーを丸ごと別の場所にコピーしてください。
 
 ## 詳しい案内
 
