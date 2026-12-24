@@ -1,4 +1,4 @@
-# ガレージ・ワイルドハート
+# ガレージ・ワイルドハート　<sub><sup>[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=44Ks44Os44O844K444O744Ov44Kk44Or44OJ44OP44O844OI)</sup></sub>
 
 **その故障、ウチらが診ます。**
 
@@ -8,7 +8,7 @@
 
 **[ゲームをダウンロード](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.48/GarageWildHeart-1.10.48-win-x64.zip)**　｜　v1.10.48・Windows x64・ZIP・約167.0 MB
 
-[遊び方](遊び方.md)　｜　[検証結果](検証.md)　｜　[更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.48)　｜　[リリース一覧](https://github.com/mezon-web/GarageWildHeart-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.48/GarageWildHeart-1.10.48-win-x64.zip.sha256)
+<sup>[遊び方](遊び方.md)　｜　[検証結果](検証.md)　｜　[更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.48)　｜　[リリース一覧](https://github.com/mezon-web/GarageWildHeart-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.48/GarageWildHeart-1.10.48-win-x64.zip.sha256)</sup>
 
 [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) を別途導入してください。日本語でオフラインプレイができます。
 
