@@ -6,9 +6,9 @@
 
 話を聞き、車を調べ、仲間と相談しながら原因を探していく、日本語の故障診断ノベルゲームです。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.49/GarageWildHeart-1.10.49-win-x64.zip)**　｜　v1.10.49・Windows x64・ZIP・約167.0 MB
+**[ゲームをダウンロード](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.50/GarageWildHeart-1.10.50-win-x64.zip)**　｜　v1.10.50・Windows x64・ZIP・約167.0 MB
 
-<sup>[遊び方](遊び方.md)　｜　[検証結果](検証.md)　｜　[更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.49)　｜　[リリース一覧](https://github.com/mezon-web/GarageWildHeart-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.49/GarageWildHeart-1.10.49-win-x64.zip.sha256)</sup>
+<sup>[遊び方](遊び方.md)　｜　[検証結果](検証.md)　｜　[更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.50)　｜　[リリース一覧](https://github.com/mezon-web/GarageWildHeart-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.50/GarageWildHeart-1.10.50-win-x64.zip.sha256)</sup>
 
 [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) を別途導入してください。日本語でオフラインプレイができます。
 
@@ -103,7 +103,7 @@
 
 会話欄をクリックするか、Enter・Spaceで読み進めます。文字の大きさ・速さや音量は「設定」で調整できます。
 
-設定とセーブデータは `GarageWildHeart.exe` と同じ場所にある `UserData` に保存されます。v1.10.47・v1.10.48からデータを引き継ぐには、ゲームを終了して以前の `UserData` フォルダーを新しい `GarageWildHeart.exe` の隣にコピーしてください。v1.10.46以前の保存先からは自動で移行されません。
+設定とセーブデータは `GarageWildHeart.exe` と同じ場所にある `UserData` に保存されます。v1.10.47以降からデータを引き継ぐには、ゲームを終了して以前の `UserData` フォルダーを新しい `GarageWildHeart.exe` の隣にコピーしてください。v1.10.46以前の保存先からは自動で移行されません。
 
 ## 詳しい案内
 
