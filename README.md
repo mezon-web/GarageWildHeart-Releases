@@ -6,9 +6,9 @@
 
 話を聞き、車を調べ、仲間と相談しながら原因を探していく、日本語の故障診断ノベルゲームです。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.48/GarageWildHeart-1.10.48-win-x64.zip)**　｜　v1.10.48・Windows x64・ZIP・約167.0 MB
+**[ゲームをダウンロード](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.49/GarageWildHeart-1.10.49-win-x64.zip)**　｜　v1.10.49・Windows x64・ZIP・約167.0 MB
 
-<sup>[遊び方](遊び方.md)　｜　[検証結果](検証.md)　｜　[更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.48)　｜　[リリース一覧](https://github.com/mezon-web/GarageWildHeart-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.48/GarageWildHeart-1.10.48-win-x64.zip.sha256)</sup>
+<sup>[遊び方](遊び方.md)　｜　[検証結果](検証.md)　｜　[更新内容](https://github.com/mezon-web/GarageWildHeart-Releases/releases/tag/v1.10.49)　｜　[リリース一覧](https://github.com/mezon-web/GarageWildHeart-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/GarageWildHeart-Releases/releases/download/v1.10.49/GarageWildHeart-1.10.49-win-x64.zip.sha256)</sup>
 
 [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) を別途導入してください。日本語でオフラインプレイができます。
 
@@ -28,13 +28,19 @@
 
 ## ゲーム画面
 
-CGアルバムは Windows 版 v1.10.48、タイトルは v1.10.47、診断機の接続・検査の準備は v1.10.46、診断と波形の比較は v1.10.44、その他の画面は v1.10.42 のものです。
+問診メモ・診断と波形の比較・見立ての振り返りは Windows 版 v1.10.49、CGアルバムは v1.10.48、タイトルは v1.10.47、診断機の接続・検査の準備は v1.10.46、その他の画面は v1.10.42 のものです。
 
 ### 会話と選択肢
 
 気になる手がかりを選び、何を確かめるかを先輩たちに相談します。お客さんの不安や、仲間のひと言への返し方にも選択肢があります。
 
 ![調べた内容をもとに次の方針を相談する会話画面](images/dialogue-choices.png)
+
+### 問診メモ
+
+「信号待ちではほとんど揺れないよ」　リンの話のどこが気になりますか？　印を付けた一言は、検査のときに読み返せます。
+
+![リンの話を読み返し、気になる一言に印を付けた問診メモ](images/interview.png)
 
 ### 診断機をつなぐ
 
@@ -46,7 +52,7 @@ CGアルバムは Windows 版 v1.10.48、タイトルは v1.10.47、診断機の
 
 ### 診断と波形の比較
 
-同じ条件で、部品を動かす前と後。グラフを並べて、どこに違いがあるかを仲間と一緒に確かめます。
+コイルを入れ替えても、同じ気筒で失火するでしょうか。入れ替える前と後で同じように加速し、グラフの違いを仲間と一緒に確かめます。
 
 ![コイル入替前後の失火回数を比較する診断画面](images/diagnostic-waveforms.png)
 
@@ -60,7 +66,12 @@ CGアルバムは Windows 版 v1.10.48、タイトルは v1.10.47、診断機の
 
 自分が話した予想や見立てを、実際に調べたことと照らし合わせて読み返せます。あとから観察が増えても、そのときの回答は残ります。
 
-![自分の回答と観察を照らし合わせる見立ての振り返り](images/reasoning-review.png)
+<details>
+<summary>振り返りの画面を見る（第3話の診断内容を含みます）</summary>
+
+![当時の回答と、その後の検査で分かったことを見比べる画面](images/reasoning-review.png)
+
+</details>
 
 ### 修理の効果をどう確かめる？
 
@@ -84,7 +95,7 @@ CGアルバムは Windows 版 v1.10.48、タイトルは v1.10.47、診断機の
 
 1. 上の「ゲームをダウンロード」からZIPを保存します。
 2. ZIPを右クリックして「すべて展開」を選びます。
-3. 展開したフォルダーの `GarageWildHeart.exe` を開き、「はじめから」を選びます。
+3. 展開したフォルダーの `GarageWildHeart.exe` を開きます。初めて遊ぶときは「はじめから」、データを引き継いだときは「つづきから」を選びます。
 
 ゲームの画像・音声・シナリオは同梱しています。`GameData` フォルダーも必要なので、実行ファイルだけを別の場所へ移動せず、展開したフォルダーごと使ってください。
 
@@ -92,7 +103,7 @@ CGアルバムは Windows 版 v1.10.48、タイトルは v1.10.47、診断機の
 
 会話欄をクリックするか、Enter・Spaceで読み進めます。文字の大きさ・速さや音量は「設定」で調整できます。
 
-設定とセーブデータは `GarageWildHeart.exe` と同じ場所にある `UserData` に保存されます。バックアップするには、ゲームを終了してから `UserData` フォルダーを丸ごと別の場所にコピーしてください。
+設定とセーブデータは `GarageWildHeart.exe` と同じ場所にある `UserData` に保存されます。v1.10.47・v1.10.48からデータを引き継ぐには、ゲームを終了して以前の `UserData` フォルダーを新しい `GarageWildHeart.exe` の隣にコピーしてください。v1.10.46以前の保存先からは自動で移行されません。
 
 ## 詳しい案内
 
